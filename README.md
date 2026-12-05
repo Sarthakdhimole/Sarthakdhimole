@@ -33,13 +33,15 @@ I enjoy solving problems, developing backend systems, working with databases, an
 
 ### 📂 Featured Projects
 
+### 📂 Featured Projects
+
 | Project | Description | Technologies |
 |---|---|---|
-| Student Management System | Student data management application | Java, JDBC, MySQL |
-| Sash World | Interactive personal web application | HTML, CSS, JavaScript |
-| JDBC Projects | Database connectivity and CRUD operations | Java, JDBC, MySQL |
+| 🎓 **Student Management System** | A Java-based application to manage student records and perform CRUD operations | Java, JDBC, MySQL |
+| 🌍 **Sash World** | An interactive personal web application with multiple features | HTML, CSS, JavaScript |
+| 🗄️ **JDBC Projects** | Collection of projects demonstrating database connectivity and CRUD operations | Java, JDBC, MySQL |
 
----
+
 
 ### 📊 GitHub Statistics
 
