@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sarthak Dhimole
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Sarthak+Dhimole+%F0%9F%91%8B;Java+Backend+Developer+%E2%98%95;Building+Real+World+Applications+%F0%9F%9A%80;Always+Learning+New+Technologies+%F0%9F%92%BB)](https://git.io/typing-svg)
 
 ### 💻 Java Backend Developer | Software Developer
