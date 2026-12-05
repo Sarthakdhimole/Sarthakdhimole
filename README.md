@@ -1,16 +1,75 @@
-## Hi there 👋
+# 👋 Hi, I'm Sarthak Dhimole
 
-<!--
-**Sarthakdhimole/Sarthakdhimole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Java Backend Developer | Software Developer
 
-Here are some ideas to get you started:
+I am a Computer Science graduate passionate about building practical software applications and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving problems, developing backend systems, working with databases, and continuously improving my programming skills.
+
+---
+
+### 🚀 About Me
+
+- 💻 Focused on Java Backend Development
+- 🌱 Learning and building real-world applications
+- 🗄️ Interested in Database Design and Backend Architecture
+- 🔧 Exploring DevOps and Cloud Technologies
+- 🎯 Goal: Become a skilled Software Developer
+
+---
+
+### 🛠️ Tech Stack
+
+**Programming Languages**
+- Java
+- Python
+- JavaScript
+
+**Backend Development**
+- Core Java
+- JDBC
+- Servlets
+- JSP
+
+**Database**
+- MySQL
+- SQL
+
+**Tools & Technologies**
+- Git & GitHub
+- Docker
+- Jenkins
+- Eclipse IDE
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+---
+
+### 📂 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| Student Management System | Student data management application | Java, JDBC, MySQL |
+| Sash World | Interactive personal web application | HTML, CSS, JavaScript |
+| JDBC Projects | Database connectivity and CRUD operations | Java, JDBC, MySQL |
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sarthakdhimole&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sarthakdhimole&layout=compact&theme=tokyonight)
+
+---
+
+### 🤝 Connect With Me
+
+- GitHub: [@Sarthakdhimole](https://github.com/Sarthakdhimole)
+
+---
+
+⭐ *Building. Learning. Improving. Every day.*
