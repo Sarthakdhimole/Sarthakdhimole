@@ -45,11 +45,17 @@ I enjoy solving problems, developing backend systems, working with databases, an
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sarthakdhimole&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sarthakdhimole&layout=compact&theme=tokyonight)
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sarthakdhimole&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
----
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sarthakdhimole&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Sarthakdhimole&theme=tokyonight&hide_border=true)
+
+</div>
 
 ### 🤝 Connect With Me
 
