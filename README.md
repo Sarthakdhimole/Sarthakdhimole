@@ -31,7 +31,7 @@ I enjoy solving problems, developing backend systems, working with databases, an
 </div>
 
 
-### 📂 Featured Projects
+
 
 ### 📂 Featured Projects
 
