@@ -21,33 +21,15 @@ I enjoy solving problems, developing backend systems, working with databases, an
 
 ### 🛠️ Tech Stack
 
-**Programming Languages**
-- Java
-- Python
-- JavaScript
 
-**Backend Development**
-- Core Java
-- JDBC
-- Servlets
-- JSP
+<div align="center">
 
-**Database**
-- MySQL
-- SQL
+### 💻 Technologies I Work With
 
-**Tools & Technologies**
-- Git & GitHub
-- Docker
-- Jenkins
-- Eclipse IDE
+[![My Skills](https://skillicons.dev/icons?i=java,python,js,html,css,mysql,git,github,docker,jenkins,eclipse&perline=6)](https://skillicons.dev)
 
-**Frontend**
-- HTML
-- CSS
-- JavaScript
+</div>
 
----
 
 ### 📂 Featured Projects
 
