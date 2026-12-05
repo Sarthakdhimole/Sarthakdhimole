@@ -56,6 +56,13 @@ I enjoy solving problems, developing backend systems, working with databases, an
 ![GitHub Streak](https://streak-stats.demolab.com?user=Sarthakdhimole&theme=tokyonight&hide_border=true)
 
 </div>
+### 🐍 Contribution Graph
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
+
+</div>
 
 ### 🤝 Connect With Me
 
