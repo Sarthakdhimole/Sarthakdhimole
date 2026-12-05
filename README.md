@@ -64,10 +64,25 @@ I enjoy solving problems, developing backend systems, working with databases, an
 
 </div>
 
+
 ### 🤝 Connect With Me
 
-- GitHub: [@Sarthakdhimole](https://github.com/Sarthakdhimole)
+\<p align="center">
+
+\<a href="[https://github.com/Sarthakdhimole](https://github.com/Sarthakdhimole)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.instagram.com/hehe_sarthak/](https://www.instagram.com/hehe_sarthak/)">   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/> \</a>
+
+\<a href="mailto\:madhurdhimole\@gmail.com">
+&#x20; \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+
+\</p>
 
 ---
+
+\<p align="center">
+&#x20; 💙 Thanks for visiting my profile!
+\</p>
 
 ⭐ *Building. Learning. Improving. Every day.*
